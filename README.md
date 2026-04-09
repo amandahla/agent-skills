@@ -39,6 +39,8 @@ Browse and discover more skills at [skills.sh](https://skills.sh/).
 | Skill | Summary |
 |-------|---------|
 | [fill-pr-description](skills/fill-pr-description/SKILL.md) | Drafts PR descriptions from commits, diffs, and repo templates; aligns checklist and type-of-change with commits. |
+| [terraform-rhcs-rosa-hcp-reviewer](skills/terraform-rhcs-rosa-hcp-reviewer/SKILL.md) | Reviews Terraform PRs for the `terraform-rhcs-rosa-hcp` ROSA HCP module (risk, HCL, RHCS/AWS). |
+| [terraform-rhcs-rosa-hcp-issue-triager](skills/terraform-rhcs-rosa-hcp-issue-triager/SKILL.md) | Triages GitHub issues for that module against ROSA docs, RHCS provider, and module ownership. |
 
 ## Repository layout
 
